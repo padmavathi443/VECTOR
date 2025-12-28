@@ -1,0 +1,348 @@
+*{
+  padding: 0px;
+  margin: 0px;
+ 
+}
+.nav{
+  width: 100%;
+  height: 10vh;
+  background:linear-gradient(to right, #FFE259, #FECF39, #FFDD53); 
+  padding-top: 30px;
+}
+a{
+  text-decoration: none;
+  color: #4A3F00;
+
+  align-content: space-between;
+  padding: 150px;
+  font-size: 24px;
+  align-items: center;
+ 
+
+ 
+}
+/* Main carousel container */
+.bnr {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  background: #000;
+}
+
+/* Full-width carousel image */
+.bnr img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Overlay gradient for better text readability */
+.bnr::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3) 0%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Service title card */
+.service-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(2, 18, 21, 0.95);
+  padding: 20px 40px;
+  border-radius: 12px;
+  font-size: 32px;
+  font-weight: bold;
+  color:white;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Service data card */
+.service-data {
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(13, 13, 13, 0.95);
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  color: #f6e104;
+  font-size: 20px;
+  line-height: 1.6;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+/* Navigation arrows */
+.bnr .fa-less-than,
+.bnr .fa-greater-than {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 40px;
+  color: rgb(233, 187, 3);
+ 
+  padding: 15px 20px;
+
+ 
+}
+
+.bnr .fa-less-than {
+  left: 20px;
+}
+
+.bnr .fa-greater-than {
+  right: 20px;
+}
+
+.bnr .fa-less-than:hover,
+.bnr .fa-greater-than:hover {
+ color: red;
+}
+
+/* Carousel indicator circles */
+.circles {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 3;
+}
+
+.circles i {
+  font-size: 12px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0.6;
+}
+
+.circles .fa-solid {
+  opacity: 1;
+  transform: scale(1.3);
+}
+
+.circles i:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+/* Book service button - top right */
+.bnr > div:last-child {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 3;
+}
+
+.bnr button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+}
+
+.bnr button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.bnr button:active {
+  transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .bnr {
+    height: 500px;
+  }
+
+  .service-title {
+    font-size: 24px;
+    padding: 15px 25px;
+  }
+
+  .service-data {
+    font-size: 14px;
+    padding: 15px 20px;
+    bottom: 80px;
+    max-width: 85%;
+  }
+
+  .bnr .fa-less-than,
+  .bnr .fa-greater-than {
+    font-size: 20px;
+    padding: 12px 16px;
+  }
+
+  .bnr .fa-less-than {
+    left: 10px;
+  }
+
+  .bnr .fa-greater-than {
+    right: 10px;
+  }
+
+  .bnr > div:last-child {
+    top: 15px;
+    right: 15px;
+  }
+
+  .bnr button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bnr {
+    height: 400px;
+  }
+
+  .service-title {
+    font-size: 20px;
+    padding: 12px 20px;
+  }
+
+  .service-data {
+    font-size: 13px;
+    padding: 12px 15px;
+    bottom: 70px;
+  }
+
+  .circles {
+    bottom: 20px;
+    gap: 8px;
+  }
+}
+.display-wrapper {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f7fb;
+}
+
+.card {
+  width: 320px;
+  padding: 26px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.card select {
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.card select:focus {
+  border-color: #4f46e5;
+}
+
+.card button {
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4f46e5;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.card button:hover {
+  background-color: #4338ca;
+}
+
+
+.banner {
+  width: 100%;
+  height: 670px;
+  background-image: url("https://cdn.pixabay.com/photo/2017/09/07/08/54/money-2724248_1280.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Dark transparent layer */
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  width: 80%;
+}
+
+.banner-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.banner-text {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.banner-btn {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.banner-btn:hover {
+  background-color: #e68a00;
+}
