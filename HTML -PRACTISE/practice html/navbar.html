@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            outline: none;
+        }
+        nav{
+            width:100%;
+            height:15vh;
+            display: flex;
+            justify-content:space-between;
+            background-color: black;
+            align-items: center;
+            box-sizing: border-box;
+            padding: 30px;
+            
+        }
+        nav img{
+            width: 150px;
+            height:75px;
+
+        }
+
+        .search{
+            width:200px;
+            height:40px;
+            position: relative;
+            
+        }
+        .search input{
+            width: 100%;
+            height: 100%;
+            border:none;
+            background: transparent;
+            font-size: 15px;
+            color: aliceblue;
+            border-bottom: 2px solid white;
+            padding-left: 5px;
+            padding-right: 30px;
+            box-sizing: border-box;
+
+
+        }
+        ::placeholder{
+            font-size: 20px;
+            color: crimson;
+        }
+        .search i{
+            position: absolute;
+            color: crimson;
+            right:3px;
+            font-size:20px;
+            top:10px;
+        }
+        .menu{
+            display: flex;
+            gap:10px;
+            font-size: 20px;
+
+        }
+        .menu i{
+            position: relative;
+            color: white;
+        }
+        menu a{
+            color: azure;
+            text-decoration: none;
+
+        }
+        .menu a:hover, menu i:hover{
+            color:crimson;
+        }
+        .submenu{
+            position: absolute;
+            top:25px;
+            right: -30px;
+            width: 100px;
+            background-color: cadetblue;
+            display: none;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 20px 8px;
+            gap:3px;
+
+
+        }
+        .menu i:hover .submenu{
+            display: flex;
+
+        }
+        .bnr{
+            width: 100%;
+            height: 85vh;
+            background: linear-gradient(yellow,pink,crimson,lavender);
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+        }
+        .vin{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 2px solid gray;
+            width: 40%;
+            gap:10px;
+            border-radius: 10px;
+            padding: 10PX;
+        
+
+
+        }
+        .vin h1{
+            color: crimson;
+        }
+        .vin p{
+            text-indent: 50px;
+            text-align: justify;
+            font-size: 18px;
+            color: blue;
+
+        }
+        button{
+            padding: 10px 25px;
+            background: transparent;
+            color: brown;
+            border: 3px ridge grey;
+            border-radius: 5px;
+        }
+        button:hover{
+            color: rgb(93, 93, 152);
+            background-color: aqua;
+        }
+        .card{
+            width:90%;
+            margin:10px auto;
+            background-color: bisque;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap:20px;
+            padding:30px 0px;
+
+
+        }
+        .con{
+            width:40%;
+            display: flex;
+            flex-direction: column;
+            background-color: cyan;
+        }
+        .con img{
+            width: 100%;
+            height: 300px;
+        }
+        .con .con2{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            /* align-items: center; */
+            /* justify-content: center; */
+        }
+        .con2{
+            padding: 20px;
+        }
+        .con2 h1{
+            text-transform: uppercase;
+            text-align: center;
+            font-size: 25px;
+            color: crimson;
+        }
+        .con2 p{
+            text-indent: 25px;
+            font-size: 20px;
+            text-align: justify;
+            
+        }
+        .con2 span{
+            font-size: 25px;
+            color: brown;
+            font-weight: bolder;
+        }
+        .con2 button{
+            align-self: flex-end;
+        }
+        .card>h1{
+            width:100%;
+            text-align: center;
+            font-size: 40px;
+            color: orangered;
+            text-transform: capitalize;
+
+        }
+        .testcon{
+            width: 100%;
+            padding: 50px 0px;
+            background-color: aqua;
+
+        }
+        .test{
+            width:40%;
+            margin: auto;
+            border: 2px solid gray;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            background-color: blanchedalmond;
+            gap:8px;
+            border-radius: 10px;
+
+
+        }
+        .test img{
+            width:100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 5px double red;
+        }
+        .test p{
+            text-indent: 10px;
+            text-align: justify;
+            text-align-last: center;
+        }
+        .test .rt{
+            font-size: 25px;
+            color: rgb(206, 167, 99);
+        }
+        .test span{
+            align-self: flex-end;
+            font-weight: bolder;
+            font-size: 25px;
+        }
+
+
+
+
+    </style>
+
+</head>
+<body>
+    <nav>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVMlO-ZNbTow_95OtlAsBvILZzDI_7TYG5w&s"/>
+        <div class="search">
+            <input type="text" placeholder="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact US</a>
+            <i class="fa-solid fa-user">
+                <div class="submenu">
+                <a href="#">Profile </a><a href="#">Edit</a><a href="#">Log Out</a>
+                </div>
+            </i>
+        </div>
+    </nav>
+
+        <div class="bnr">
+            <div class="vin">
+                <h1>Welcome to Vector India</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quibusdam cumque laborum laudantium. Explicabo vel ratione harum sit rem? Eaque unde, impedit ratione praesentium adipisci exercitationem delectus labore culpa libero similique atque rem est? Maiores obcaecati tempora quasi. Ad incidunt enim ab, hic quasi ea libero error dolorem id velit numquam eos optio ipsam aliquid dignissimos repudiandae obcaecati corporis accusamus expedita quibusdam deserunt dolore ex? Accusantium modi aliquid ex, ducimus architecto eveniet in atque delectus odio impedit maiores velit, facilis enim explicabo cum? Aperiam iste ut cum officia possimus nostrum, debitis vitae? Et quo deleniti quidem ab! Animi, reprehenderit? Porro cum nam necessitatibus similique consequatur, temporibus animi illo numquam, eligendi sequi voluptatem vel, officiis libero. Cum excepturi expedita nemo ad odit non dignissimos modi. Pariatur at quasi laborum. Libero cumque, nihil aspernatur excepturi consequatur molestiae nostrum, quo impedit sit repudiandae, voluptatem modi qui vero suscipit? Beatae aspernatur voluptates iste culpa nam!
+                </p>
+                <button>Know More</button>
+            </div>
+        </div>
+        <div class="card">
+            <h1>Games in India</h1>
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+           
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+          
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+           
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+         
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+            
+            <div class="con">
+                <img src="https://s.hdnux.com/photos/01/27/10/57/22842318/4/1200x0.jpg" alt="">
+                <div class="con2">
+                <h1>Hockey</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi odio commodi cupiditate non aut, harum vel nostrum numquam quas accusantium possimus accusamus voluptatum dicta tenetur explicabo provident reprehenderit ipsam nemo, vero incidunt aspernatur praesentium fuga. Molestias officiis nostrum blanditiis sunt optio corrupti placeat unde saepe ad voluptas? Quasi, consequuntur quia?</p>
+                <span>450/-</span>
+                <button>Know More...</button>
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <div class="testcon">
+            <div class="test">
+                 <img src="https://img.freepik.com/free-vector/smiling-young-man-illustration_1308-174669.jpg?semt=ais_hybrid&w=740&q=80"/>
+                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum quidem excepturi ratione provident deleniti impedit veniam veritatis quam, labore minima ullam nulla placeat quasi perspiciatis tenetur, et nam expedita assumenda, corporis praesentium odio. Sit quam quibusdam exercitationem mollitia! Dolor a magni repellendus debitis exercitationem assumenda, temporibus eum ipsum officiis iste earum. Assumenda enim dicta nisi rerum. Maiores error similique quasi accusantium magnam excepturi amet earum fuga assumenda, placeat minima ex recusandae corrupti blanditiis totam voluptatum quas architecto rerum. Doloribus vitae laudantium, animi quod magnam ullam vel dolore velit dicta esse nobis aut quos facilis rem debitis, repudiandae fugiat. Atque, expedita!
+
+                 </p>
+                <div class="rt">
+                    <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+
+
+                </div>
+                <span>Arun Kumar</span>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>

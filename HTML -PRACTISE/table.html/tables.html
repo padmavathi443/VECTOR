@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>SNO</th>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Kiran</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Ramya</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Tarun</td>
+            <td>34</td>
+        </tr>
+    </table>
+    <table border="1">
+        <tr>
+            <th colspan="5">MACHINE LEARNING SDP</th>
+        </tr>
+        <tr>
+            <td></td>
+            <td>9:00-10:00</td>
+            <td>11:00-12:00</td>
+            <td>1:00-2:00</td>
+            <td>3:00-5:00</td>
+        </tr>
+        <tr>
+            <td>Mon</td>
+            <td rowspan="2" colspan="2">Amar</td>
+            <td>Guru</td>
+            <td>Naresh</td>
+        </tr>
+        <tr>
+            <td>Tues</td>
+            <td colspan="2">Kumar</td>
+        </tr>
+        <tr>
+            <td>Wed</td>
+            <td>Ram</td>
+            <td colspan="2">Rishi</td>
+            <td>Ganesh</td>
+        </tr>
+        <tr>
+            <td>Thu</td>
+            <td colspan="2" rowspan="3">Lab</td>
+            <td colspan="2">Arun</td>
+
+        </tr>
+        <tr>
+            <td>Fri</td>
+            <td>Arun</td>
+            <td>Rakesh</td>
+        </tr>
+        <tr>
+            <td>Sat</td>
+            <td colspan="2">Exam</td>
+        </tr>
+    </table>
+
+    <!--Nested table-->
+    <table border="1">
+        <tr>
+            <th>Branch</th>
+            <th>Employee Count</th>
+        </tr>
+        <tr>
+            <td>Hyd</td>
+            <td>
+                <table border="1">
+                    <tr><td>Dev</td><td>10</td></tr>
+                    <tr><td>TESTER</td><td>40</td></tr>
+                    <tr><td>HR</td><td>10</td></tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <th>Banglore</th>
+            <td>
+            <table border="1">
+                <tr><td>DEV</td><td>67</td></tr>
+                <tr><td>TESTER</td><td>69</td></tr>
+            </table>
+            </td>
+        </tr>
+        <tr>
+            <th>karnataka</th>
+            <td>
+                <table border="1">
+                    <tr><td>GO</td><td>67</td></tr>
+                    <tr><td>jhg</td><td>89</td></tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>
