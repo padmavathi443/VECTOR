@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🍽 Recipe Finder</h1>
+
+    <div class="controls">
+        <input type="text" class="searchBox" placeholder="Search recipe..." />
+        <button class="searchBtn">Search</button>
+
+        <select class="filterType">
+            <option value="all">All</option>
+            <option value="veg">Veg</option>
+            <option value="nonveg">Non-Veg</option>
+        </select>
+
+        <select class="sortPrice">
+            <option value="default">Sort by Price</option>
+            <option value="low">Low to High</option>
+            <option value="high">High to Low</option>
+        </select>
+    </div>
+
+    <div class="recipe-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
